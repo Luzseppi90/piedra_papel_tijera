@@ -1,7 +1,7 @@
 nombre1 = input("como se llama el jugador1?")
 nombre2 =  input("como se llama el jugador 2?")
 
-jugador1=input("HOLA JUGADOR 1! ¿QUE ELIGES? ¿PIEDRA, PAPEL O TIJERA?: ")
+jugador1=input("HOLA giJUGADOR 1! ¿QUE ELIGES? ¿PIEDRA, PAPEL O TIJERA?: ")
 jugador2=input("HOLA JUGADOR 2! ¿QUE ELIGES? ¿PIEDRA, PAPEL O TIJERA?: ")
 
 if jugador1==jugador2:
